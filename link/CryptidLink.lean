@@ -64,3 +64,4 @@ import CryptidLink.L17K41shortSafety
 import CryptidLink.L17G3K41TailFirstReturn
 import CryptidLink.L17G3CFinishFirstReturn
 import CryptidLink.L17G3E60FirstReturn
+import CryptidLink.L17C0Guard0111Return
