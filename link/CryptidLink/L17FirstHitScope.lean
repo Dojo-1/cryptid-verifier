@@ -40,7 +40,9 @@ not a semantic property of every C configuration. -/
 theorem e95_widthFour_source_left_head_one
     (u v : ℕ) (S : E95Bits) :
     (widthFourCutSource u v S).tape.left.head = (1 : Fin 2) := by
-  rfl
+  change (push (([1, 0] : List (Fin 2)) ^ 2) _).head = (1 : Fin 2)
+  rw [ListBlank.append_pow_succ ([1, 0] : List (Fin 2)) 1]
+  simp only [ListBlank.append, ListBlank.head_cons]
 
 /-- Thus the source of either E88 or E94 is NOT in the target
 blank-left C section, even though its control state is C. -/
