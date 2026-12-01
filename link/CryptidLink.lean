@@ -65,3 +65,4 @@ import CryptidLink.L17G3K41TailFirstReturn
 import CryptidLink.L17G3CFinishFirstReturn
 import CryptidLink.L17G3E60FirstReturn
 import CryptidLink.L17FirstHitScope
+import CryptidLink.L17SecondSectionHit
