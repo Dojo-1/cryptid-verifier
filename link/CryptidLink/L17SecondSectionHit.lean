@@ -72,7 +72,8 @@ from this endpoint. It may of course continue by other transitions. -/
 theorem e96_second_section_hit_reads_zero (R : E96Bits) :
     (Cfg.headRight C default (push [0, 1, 1] R)).tape.right.head =
       (0 : Fin 2) := by
-  rfl
+  change (push [0, 1, 1] R).head = (0 : Fin 2)
+  simp only [ListBlank.append, ListBlank.head_cons]
 
 /-- A generic exact first-arrival followed by a terminal right bit 1
 has its SECOND section hit at T+2 and no other section visit at any
