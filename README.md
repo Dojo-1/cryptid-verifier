@@ -66,6 +66,17 @@ One machine-checked orbit theorem reaches a macro state with a counter approxima
 
 The later formal programme proves guarded return paths, restricted internal-graph termination, unique ancestry within that graph, and literal head/tape transport. The raw transition is **not injective**; no integer affine ranking function of the specified per-mode counter form decreases on every internal D/G row. This rules out **that ranking family**, not all possible termination arguments.
 
+### Recent machine-checked E60 first-arrival results
+
+The positive-width width-four checkpoint families now have **exact first-arrival** theorems at the blank-left-C section, not merely endpoint reachability:
+
+| Guarded source | First blank-left-C clock | Lean proof |
+| :-- | :-- | :-- |
+| G1 with \(M=m+1\ge1\) | \(214+6M+2u+4v\) | [E88 / PR #82](https://github.com/Dojo-1/cryptid-verifier/pull/82) |
+| G3 with \(M=m+1\ge1\) | \(268+6M+2u+2v\) | [E94 / PR #88](https://github.com/Dojo-1/cryptid-verifier/pull/88) |
+
+Both quantify over every \(u,v\in\mathbb N\) and arbitrary full right exteriors; their Lean link builds and axiom audits passed. The starting C checkpoints **have nonblank left tape**, whereas their first-hit endpoints have blank left tape. They are *first hits of a different section*, not proof that the same checkpoint section repeats. [E95](analysis/l17-threeblock-census/E95_RESEARCH.md) audits this source/target distinction. Positive-time re-entry, mixed-stack closure and global blank-tape nonhalting remain open.
+
 ### The most recent merged mixed-boundary work
 
 | Source on `main` | Actual theorem scope | What it does not establish |
