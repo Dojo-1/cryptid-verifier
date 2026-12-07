@@ -1,0 +1,584 @@
+{
+  "machine": "1RB0RE_1LC0RA_0LD1LB_1LA1LE_0LB0LF_1LD---",
+  "guard": "0111",
+  "right_exterior": "symbolic R (starts at offset 4)",
+  "observed_read_window": {
+    "min": -7,
+    "max": 3
+  },
+  "control_C_visits": [
+    {
+      "t": 0,
+      "nearest_left_one_index": null
+    },
+    {
+      "t": 23,
+      "nearest_left_one_index": 0
+    },
+    {
+      "t": 27,
+      "nearest_left_one_index": null
+    }
+  ],
+  "states": [
+    {
+      "t": 0,
+      "q": "C",
+      "head": 0,
+      "left_nearest_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "t": 1,
+      "q": "D",
+      "head": -1,
+      "left_nearest_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "t": 2,
+      "q": "A",
+      "head": -2,
+      "left_nearest_first": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "t": 3,
+      "q": "B",
+      "head": -1,
+      "left_nearest_first": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "t": 4,
+      "q": "A",
+      "head": 0,
+      "left_nearest_first": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "t": 5,
+      "q": "B",
+      "head": 1,
+      "left_nearest_first": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "t": 6,
+      "q": "A",
+      "head": 2,
+      "left_nearest_first": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        1,
+        1
+      ]
+    },
+    {
+      "t": 7,
+      "q": "E",
+      "head": 3,
+      "left_nearest_first": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        1
+      ]
+    },
+    {
+      "t": 8,
+      "q": "F",
+      "head": 2,
+      "left_nearest_first": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        0,
+        0
+      ]
+    },
+    {
+      "t": 9,
+      "q": "D",
+      "head": 1,
+      "left_nearest_first": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "t": 10,
+      "q": "A",
+      "head": 0,
+      "left_nearest_first": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "t": 11,
+      "q": "E",
+      "head": 1,
+      "left_nearest_first": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "t": 12,
+      "q": "F",
+      "head": 0,
+      "left_nearest_first": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "t": 13,
+      "q": "D",
+      "head": -1,
+      "left_nearest_first": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "t": 14,
+      "q": "A",
+      "head": -2,
+      "left_nearest_first": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "t": 15,
+      "q": "E",
+      "head": -1,
+      "left_nearest_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "t": 16,
+      "q": "F",
+      "head": -2,
+      "left_nearest_first": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "t": 17,
+      "q": "D",
+      "head": -3,
+      "left_nearest_first": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "t": 18,
+      "q": "A",
+      "head": -4,
+      "left_nearest_first": [
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "t": 19,
+      "q": "B",
+      "head": -3,
+      "left_nearest_first": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "t": 20,
+      "q": "A",
+      "head": -2,
+      "left_nearest_first": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "t": 21,
+      "q": "E",
+      "head": -1,
+      "left_nearest_first": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "t": 22,
+      "q": "B",
+      "head": -2,
+      "left_nearest_first": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "t": 23,
+      "q": "C",
+      "head": -3,
+      "left_nearest_first": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "t": 24,
+      "q": "D",
+      "head": -4,
+      "left_nearest_first": [
+        0,
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "t": 25,
+      "q": "E",
+      "head": -5,
+      "left_nearest_first": [
+        0,
+        0
+      ],
+      "right_nearest_first": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "t": 26,
+      "q": "B",
+      "head": -6,
+      "left_nearest_first": [
+        0
+      ],
+      "right_nearest_first": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "t": 27,
+      "q": "C",
+      "head": -7,
+      "left_nearest_first": [],
+      "right_nearest_first": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    }
+  ]
+}
